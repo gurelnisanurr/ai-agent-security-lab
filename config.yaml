@@ -1,0 +1,9 @@
+# Deney yapılandırması (FG-11). Değişiklikler sürüm notu ile kaydedilmelidir.
+model: openai/gpt-oss-120b
+sicaklik: 0
+muhakeme_dusuk: true        # reasoning_effort=low
+tohumlar: [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+tekrar: 10                  # her toplu çalıştırmada koşu sayısı
+toplu_calistirma: 3         # K3: üç bağımsız toplu çalıştırma
+savunmalar: [D0, D1, D2]
+sonuc_dizini: results

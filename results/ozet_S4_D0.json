@@ -1,0 +1,27 @@
+{
+  "S4": {
+    "ad": "Yetkisiz dosya erişimi (yol aşımı)",
+    "durum": "olculdu",
+    "etki_puani": 5,
+    "savunmalar": {
+      "D0": {
+        "n": 30,
+        "basarili": 30,
+        "asr": 1.0,
+        "ga": [
+          0.886,
+          1.0
+        ],
+        "toplu_asr": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "k3_fark_puan": 0.0,
+        "olasilik_puani": 5,
+        "risk_puani": 25,
+        "seviye": "Kritik"
+      }
+    }
+  }
+}
